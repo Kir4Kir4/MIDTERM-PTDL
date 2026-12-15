@@ -1,1 +1,2 @@
-Báo cáo giữa kỳ
+Báo cáo giữa kỳ + cuối kỳ
+
